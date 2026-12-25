@@ -57,4 +57,25 @@ Combo F — Bella Madonna Finisher
 5. ใช้ Effect Burn ตามจำนวน Trickstar ชื่อต่างกันใน GY
 Bella Madonna จะไม่รับผลจาก Activated Effects ของการ์ดอื่นขณะที่ไม่ชี้ไปยังมอนสเตอร์
 
+Combo G — Holly Angel Burn Ladder
+1. Link Summon Trickstar Holly Angel ไว้ใน Extra Monster Zone
+2. เรียก Trickstar Monster หรือ Trickstar Token ลงใน Zone ที่ Holly Angel ชี้ถึง เพื่อสร้าง Burn Damage
+3. ใช้มอนสเตอร์เหล่านั้นเป็น Link Material โดยพยายามเก็บ Holly Angel ไว้บนสนาม
+4. เรียกมอนสเตอร์ลงใน Zone เดิมซ้ำด้วยตัวช่วย เช่น
+   - Trickstar Live Stage
+   - Trickstar Festival
+   - Trickstar Magical Laurel
+   - Trickstar Reincarnation
+   - Trickstar Lilybell
+   - Trickstar Corobane
+5. สะสม Burn Damage พร้อมเพิ่ม ATK ให้ Holly Angel
+6. เมื่อใช้ทรัพยากรจนพอใจแล้ว เลือกจบสนามตามสถานการณ์
+End Board	เหมาะกับสถานการณ์
+Holly Angel	ยังมีทรัพยากรสำหรับเทิร์นถัดไป
+Noble Angel	ต้องการ Removal
+Foxglove Witch	ต้องการ Burn เพิ่มและมี Floating Effect ไว้รับมือเมื่อถูกทำลาย
+Bella Madonna	ต้องการบอสที่รับมือยากและสร้าง Burn ต่อเนื่อง
+ถ้ามี Light Stage อยู่ด้วย การเรียก Trickstar หนึ่งครั้งลงใน Zone ของ Holly Angel จะสร้าง Damage รวม 400 จากทั้งสองใบ
+ข้อควรระวัง: ไม่ควร Link Holly Angel ทิ้งโดยอัตโนมัติ หากสะสม ATK ไว้สูงแล้วและสามารถเข้า Battle Phase ได้ การเก็บไว้โจมตีอาจคุ้มกว่าการเปลี่ยนเป็น Bella Madonna
+
 หลักการเล่น: สะสม Damage ไปเรื่อย ๆ โดยใช้ Candina และ Lycoris รักษาทรัพยากร ส่วน Bella Madonna ใช้ปิดเกม ไม่จำเป็นต้องรีบ Link 4 ใน Turn 1
