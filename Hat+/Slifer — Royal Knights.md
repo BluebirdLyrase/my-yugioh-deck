@@ -30,7 +30,6 @@ Combo B — Slifer Revival
 6. Slifer กลับลง GY ใน EP เพราะถูก Special Summon
 สามารถใช้ Revived Sky God ใบถัดไปชุบขึ้นมาใหม่ได้ 
 
-
 Combo C — Joker's Wild
 1. Set Joker's Wild
 2. ใน Main Phase หรือ Battle Phase ใช้ Effect ส่ง Joker's Straight จาก Deck ลง GY
