@@ -1,4 +1,5 @@
 ﻿Playstyle: Burn / Link Summon / Attrition
+
 Combo A — Classic Burn Engine
 การ์ดเริ่มต้น: Trickstar Candina
 1. NS Candina
@@ -8,6 +9,7 @@ Combo A — Classic Burn Engine
 5. ในเทิร์นคู่ต่อสู้ Lycoris จะสร้าง Damage เมื่อมีการ์ดเข้ามือ
 6. เทิร์นถัดไป NS Candina เพื่อค้นการ์ดอีกครั้ง
 หากจั่ว Light Stage มาก่อน ให้ใช้ค้น Candina เป็นการ์ดเริ่มต้นได้เช่นกัน
+
 Combo B — Reincarnation Burn
 เริ่มต้น: Lycoris + Light Stage บนสนาม + Reincarnation ที่ Set ไว้
 1. รอให้คู่ต่อสู้มีการ์ดในมือจำนวนมาก
@@ -19,6 +21,7 @@ Combo B — Reincarnation Burn
 ตัวอย่าง คู่ต่อสู้มีการ์ดห้าใบ:
 - Lycoris หนึ่งตัว: 1200 Damage
 - Lycoris สองตัว: 2400 Damage
+
 Combo C — Nightshade One-card Link
 1. NS Trickstar Nightshade
 2. Link Summon Trickstar Colchica หรือ Trickstar Bloom
@@ -28,6 +31,7 @@ Combo C — Nightshade One-card Link
 - Holly Angel — Burn
 - Crimson Heart — จั่วการ์ดและเพิ่ม LP
 - Noble Angel — ค้น Blue Tears และช่วยกำจัดการ์ด
+
 Combo D — Festival into Noble Angel
 1. ใช้ Trickstar Festival สร้าง Token สองตัว
 2. Link Summon Trickstar Noble Angel
@@ -44,6 +48,7 @@ Combo E — Crimson Heart & Mandrake
 4. Mandrake SS ตัวเอง
 5. ใช้ Mandrake เป็น Material สำหรับ Link Monster ตัวถัดไป
 หากมี LP สูงกว่าคู่ต่อสู้อย่างน้อย 2000 จะได้จั่วสองใบแทนหนึ่งใบ
+
 Combo F — Bella Madonna Finisher
 1. สร้าง Trickstar Link Monster ด้วย Nightshade, Festival หรือ Live Stage
 2. Link Summon Foxglove Witch เพื่อ Burn ตามจำนวนการ์ดบนสนามคู่ต่อสู้

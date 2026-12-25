@@ -18,7 +18,7 @@ Combo B — Reactor Slime
 หากเปิดมือไม่พร้อมเรียก Ra ให้ใช้ Reactor Slime ใน Battle Phase สังเวยตัวเองเพื่อ Set Metal Reflect Slime ซึ่งสามารถเปิดใช้งานได้ทันที
 
 ระวัง: หลังสร้าง Token ด้วย Reactor Slime จะเรียกได้เฉพาะ Divine-Beast ตลอดเทิร์นที่เหลือ จึงไม่สามารถนำ Token ไป Link Summon ในเทิร์นนั้นได้ 
-db.yugioh-card.com
+
 
 Combo C — Immortal Phoenix Cycle
 การ์ดเริ่มต้น: Ra บนสนาม + The True Sun God
@@ -29,7 +29,7 @@ Combo C — Immortal Phoenix Cycle
 5. จ่าย 1000 LP เพื่อส่งมอนสเตอร์บนสนามลง GY โดยไม่ Target
 6. ใน EP Phoenix จะเปลี่ยนเป็น Sphere Mode
 7. เทิร์นถัดไป สังเวย Sphere Mode เพื่อเรียก Ra ที่มี ATK 4000 
-   db.yugioh-card.com+1
+   +1
 Combo D — Ice Barrier Recovery
 1. ใช้ Ice Barrier หยุดมอนสเตอร์ที่โจมตี
 2. Banish Ice Barrier จาก GY
